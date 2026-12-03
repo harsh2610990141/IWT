@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Portal</title>
+  </head>
+  <body>
+    <div>
+      <h2>Student Registration Form</h2>
+      <form method="POST">
+        <div>
+          <label for="fullname">Full Name:</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+          />
+        </div>
+        <br />
+
+        <div>
+          <label for="email">Email Address:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="student@university.edu"
+          />
+        </div>
+        <br />
+        <div>
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Create a password"
+          />
+        </div>
+        <br />
+        <div>
+          <label>Gender:</label>
+          <div class="radio-group">
+            <label
+              ><input type="radio" name="gender" value="male" /> Male</label
+            >
+            <label
+              ><input type="radio" name="gender" value="female" /> Female</label
+            >
+          </div>
+        </div>
+        <br />
+        <div>
+          <label for="department">Department / Course:</label>
+          <select id="department" name="department">
+            <option value="">--Select Course--</option>
+            <option value="mca">Master of Computer Applications (MCA)</option>
+            <option value="btech">B.Tech Computer Science</option>
+            <option value="bca">Bachelor of Computer Applications (BCA)</option>
+            <option value="mba">Master of Business Administration</option>
+          </select>
+        </div>
+        <br />
+        <div>
+          <label>Extracurricular Interests:</label>
+          <div class="checkbox-group">
+            <label
+              ><input type="checkbox" name="interest" value="coding" /> Coding
+              Club</label
+            >
+            <label
+              ><input type="checkbox" name="interest" value="sports" /> Football
+              / Sports</label
+            >
+            <label
+              ><input type="checkbox" name="interest" value="music" /> Music
+              Club</label
+            >
+          </div>
+        </div>
+        <br />
+        <div class="form-group">
+          <label for="address">Residential Address:</label>
+          <textarea
+            id="address"
+            name="address"
+            placeholder="Enter your full address"
+          ></textarea>
+        </div>
+        <br />
+        <div class="btn-container">
+          <button type="submit">Register Now</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
