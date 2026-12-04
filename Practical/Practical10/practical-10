@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling & Selectors Demonstration</title>
+
+   
+
+<style>
+      body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: rgb(40, 40, 40);
+            background-color: #f7f9fa;
+            margin: 0;
+            padding: 20px;
+        }
+        .demo-card {
+            background: #ffffff;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            padding: 25px;
+            max-width: 650px;
+            margin: 20px auto;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h1 {
+            font-size: 2.2rem;
+            color: #1e3a8a;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+</style>
+
+</head>
+
+<body>
+
+    <div class="demo-card">
+        <!-- Inline CSS Example -->
+        <h1 style="color: #0d9488; font-family: monospace;">Inline CSS Header</h1>
+
+        <p>This paragraph uses <strong>Internal CSS</strong> defined in the head section. It utilizes <code>rem</code>
+            units for scalable typography and <code>rgb()</code> color values for text tone.</p>
+
+
+    </div>
+
+</body>
+
+</html>
