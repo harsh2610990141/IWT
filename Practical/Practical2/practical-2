@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Computer Applications</title>
+    
+</head>
+<body>
+
+    <header>
+        <h1>Department of Computer Applications</h1>
+        <p>Empowering the next generation of software engineers and technologists</p>
+    </header>
+
+    <!-- NAV: Main navigation links for the department site -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#curriculum">Core Curriculum</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <div >
+            <section >
+                <h2>Welcome to the B.Tech Program</h2>
+                <p>Our undergraduate program is designed to provide a strong foundation in modern computing, preparing students for dynamic careers in software development, database administration, and system engineering.</p>
+            </section>
+            <section >
+                <h2>Core Coursework</h2>
+                <p>Our curriculum balances theoretical foundations with intensive practical application. Key subjects include:</p>
+                <article>
+                    <h3>Web Technologies</h3>
+                    <p>Focuses on full-stack development, semantic HTML5, CSS3 styling, and building interactive, responsive web applications.</p>
+                </article>
+                <article>
+                    <h3>Data Structures and Algorithms (C)</h3>
+                    <p>Explores algorithmic efficiency, memory management, and advanced data manipulation using C++ to solve complex computational problems.</p>
+                </article>
+              
+            </section>
+        </div>
+
+        
+            
+            <h3>Quick Links</h3>
+          <nav>
+                <a href="#">Academic Calendar</a>
+                <a href="#">Student Portal</a>
+                <li><a href="#">Faculty Directory</a>
+                </nav>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER: Authorship, copyright, and contact information -->
+    <footer>
+        <p>&copy; 2026 Department of Computer Applications. All rights reserved.</p>
+        <p>Contact: admin@dept.edu | Phone: +1-234-567-8900</p>
+    </footer>
+
+</body>
+</html>
